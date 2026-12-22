@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "weather_code": 3,
+  "temp_max": 17.1,
+  "temp_min": 13.8,
+  "temp_mean": 15.4,
+  "precipitation": 0,
+  "sunshine": 15813.46,
+  "wind_speed_max": 10.5,
+  "sunrise": "2026-12-21T07:28",
+  "sunset": "2026-12-21T17:20",
+  "sunshine_duration_seconds": 15813.46,
+  "sunshine_duration_minutes": 264,
+  "estimated_daily_sunshine_minutes": 132,
+  "estimated_daily_sunshine": "2 h 12 min",
+  "sunshine_difference_minutes": 132,
+  "sunshine_consistency": "Faible"
+}
