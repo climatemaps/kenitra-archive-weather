@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-22",
+  "weather_code": 51,
+  "temp_max": 18.1,
+  "temp_min": 12.6,
+  "temp_mean": 15.5,
+  "precipitation": 1.8,
+  "sunshine": 25996.96,
+  "wind_speed_max": 20.2,
+  "sunrise": "2026-12-22T07:29",
+  "sunset": "2026-12-22T17:20",
+  "sunshine_duration_seconds": 25996.96,
+  "sunshine_duration_minutes": 433,
+  "estimated_daily_sunshine_minutes": 87,
+  "estimated_daily_sunshine": "1 h 27 min",
+  "sunshine_difference_minutes": 346,
+  "sunshine_consistency": "Faible"
+}
