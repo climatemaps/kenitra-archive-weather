@@ -1,14 +1,13 @@
 {
   "success": true,
-  "date": "2026-12-31T16:14:42.574Z",
-  "message": "Données mises à jour avec succès (2026-11-30 à 2026-12-30), 31 jours mis à jour",
-  "initialStartDate": "2026-11-30",
-  "initialEndDate": "2026-12-30",
-  "finalStartDate": "2026-11-30",
-  "finalEndDate": "2026-12-30",
+  "date": "2027-01-01T16:32:21.681Z",
+  "message": "Données mises à jour avec succès (2026-12-01 à 2026-12-31), 31 jours mis à jour",
+  "initialStartDate": "2026-12-01",
+  "initialEndDate": "2026-12-31",
+  "finalStartDate": "2026-12-01",
+  "finalEndDate": "2026-12-31",
   "attempts": 0,
   "daysUpdated": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
@@ -38,12 +37,13 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "missingDays": [],
   "attemptDetails": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "success": true
     }
   ]
